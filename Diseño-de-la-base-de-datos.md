@@ -91,6 +91,7 @@
 ### Roles:
 
 `role_id`: Identificador único del rol.
+
 `name`: Nombre del rol. 
 
 ### Users:
@@ -100,4 +101,5 @@
 `username`: Nombre de usuario del usuario.
 
 `email`: Correo electrónico del usuario.
+
 `role_id`: Identificador del rol del usuario. 
