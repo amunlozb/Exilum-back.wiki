@@ -25,7 +25,8 @@ En este apartado, se explicará todo el proceso que tiene lugar desde que el usu
 
 ![Diagrama_Auth](https://i.ibb.co/7V36bXh/Captura-de-pantalla-2024-05-20-153307.png)
 
-1. Los datos del formulario de login que ha rellenado el cliente se envían al servidor
+1. Los datos del formulario de login que ha rellenado el cliente se envían al servidor  
+
 2. El servidor comprueba que estos datos corresponden con aquellos de la Realtime Database, en la que se almacenan tanto los usuarios como sus roles.
 3. Si los datos corresponden, la base de datos devuelve un "OK" acompañado de los roles del mismo usuario. Esta respuesta se envía al servidor.
 3.5. El servidor se prepara para crear un token JWT que será devuelto al usuario posteriormente. Este JWT incluye los roles del usuario (obviamente encriptados).
