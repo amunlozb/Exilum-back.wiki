@@ -12,6 +12,7 @@ Antes de presentar el diagrama, debemos conocer quiénes son los miembros que pa
 
 * **Cliente**: Será el navegador web que utilice el usuario (Ejemplos: Chrome, Firefox, Edge, Opera).
 * **Servidor**: Será la API (desplegada en la nube) a la que llegarán las peticiones del cliente.
+* **Realtime Database**: Base de datos NO-SQL en la que se almacenan todos los datos de los usuarios, acompañados de sus roles.
 * **Firebase\* Resource Server**: Servicio ofrecido por la nube de Google, será la entidad que firme los tokens JWT para proporcionar una mayor seguridad.
 
 > Aunque es cierto que Firebase ofrece soluciones que ya vienen hechas para facilitar todo el proceso de autenticación, en este proyecto no se hace uso de absolutamente ninguna de estas soluciones, ya que no sería posible evaluar la codificación de este apartado. Por este motivo, se ha configurado Firebase como un "Resource Server", cuya única función es firmar los tokens JWT, así aportando una mayor seguridad que si los firmara en mi API. 
